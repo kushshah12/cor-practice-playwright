@@ -1,0 +1,16 @@
+{
+  "name": "cor-practice-playwright",
+  "version": "1.0.0",
+  "description": "Playwright end-to-end suite for the CORLabs automation practice site (corlabs.dev/practice)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  },
+  "private": true
+}
